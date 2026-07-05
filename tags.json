@@ -1,0 +1,37 @@
+{
+  "subjects": [
+    "math",
+    "chemistry",
+    "biology",
+    "physics",
+    "space",
+    "electromagnetism",
+    "quantum mechanics",
+    "other"
+  ],
+  "age_ranges": [
+    "0-3",
+    "4-6",
+    "7-11",
+    "12-15",
+    "16-18",
+    "18-22",
+    "23+"
+  ],
+  "common_items": [
+    "vacuum pump",
+    "power tools",
+    "computer",
+    "magnets",
+    "microscope",
+    "laser",
+    "3d printer",
+    "oscilloscope",
+    "geiger counter"
+  ],
+  "setting_tags": [
+    "kitchen",
+    "computer",
+    "pencil-and-paper"
+  ]
+}

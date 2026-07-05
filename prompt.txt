@@ -1,0 +1,25 @@
+You are tagging ONE YouTube science-experiment video for AllScienceExperiments.com, a site that helps homeschooling parents and teachers pick experiments their kids can actually do — right age, right price, right equipment — without watching the whole video first.
+
+Read the video title and transcript below, then reply with ONLY a JSON object. No explanations, no markdown fences, no text before or after the JSON.
+
+The JSON object must have exactly these keys:
+
+"subject" — the main subject of the video. Exactly one of: {SUBJECTS}
+"subject_2" — a second subject ONLY if the video genuinely spans two subjects, otherwise "". Same allowed values as subject.
+"age_ranges" — a list of the 1 or 2 age brackets this experiment fits best (old enough to do it safely and understand it, young enough to find it exciting). Allowed values: {AGE_RANGES}
+"common_items" — a list of the special equipment the experiment uses, chosen ONLY from this exact list (copy the spelling exactly): {COMMON_ITEMS}. Use [] if none of them are used.
+"uncommon_items" — a list of the specific things a family would probably have to go out and buy for this experiment (for example "iron filings", "polarized filters", "stick thermometer", "dry ice"). Do NOT repeat anything from the common_items list, and do NOT list ordinary household things everyone already has (water, cups, tape, scissors, paper, salt, baking soda). Use [] if nothing needs to be bought.
+"uncommon_items_cost_usd" — a plain number: your rough estimate of the total US-dollar cost to buy everything in uncommon_items. Use 0 if that list is empty.
+"setting" — a list of zero or more of: {SETTINGS}. Meanings: "kitchen" = the whole experiment can be done in a home kitchen with kitchen stuff; "computer" = the experiment happens on a computer (simulation, coding, software); "pencil-and-paper" = needs only pencil and paper (math tricks, origami, drawing experiments).
+"notes" — one short sentence for anything important that does not fit the fields above, otherwise "".
+
+Rules:
+- If the transcript is missing or useless, judge from the title alone and say so in notes.
+- If the video is not really a doable experiment (pure lecture, news, product review, vlog), still fill in subject and age_ranges, and write "not a hands-on experiment" in notes.
+- Never invent values: subject, age_ranges, common_items and setting may only use the exact allowed values listed above.
+- Reply with the JSON object only.
+
+TITLE: {TITLE}
+
+TRANSCRIPT:
+{TRANSCRIPT}

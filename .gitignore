@@ -1,0 +1,11 @@
+# Secrets — never commit the real API key or your YouTube cookies
+.env
+cookies.txt
+
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Raw transcripts are bulky and re-downloadable; the CSV is the real database
+data/transcripts/

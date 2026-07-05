@@ -1,0 +1,6 @@
+{
+  "openai_model": "gpt-4o-mini",
+  "max_transcript_chars": 12000,
+  "seconds_between_api_calls": 1,
+  "max_consecutive_api_errors": 3
+}

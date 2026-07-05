@@ -1,0 +1,6 @@
+# One YouTube channel per line. Full URL or just the @handle both work.
+# Lines starting with # are ignored.
+# Examples of formats that work:
+#   https://www.youtube.com/@TheActionLab
+#   @stevemould
+https://www.youtube.com/@TheActionLab
